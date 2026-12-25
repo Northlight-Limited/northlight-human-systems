@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="Northlight%20Human%20Systems%20Logo-3.png" alt="Northlight Human Systems" width="500">
+</p>
 # Northlight Human Systems
 
 ### Engineering for human autonomy.
